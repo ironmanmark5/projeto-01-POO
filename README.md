@@ -1,4 +1,4 @@
-# Lab: Encapsulamento e Integridade em Java
+# GCT052 - POO: Encapsulamento e Integridade em Java
 
 Projeto focado na transição de um modelo de dados exposto para uma arquitetura protegida por encapsulamento e cópias defensivas.
 
